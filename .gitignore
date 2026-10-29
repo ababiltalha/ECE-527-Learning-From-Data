@@ -36,3 +36,5 @@ Thumbs.db
 build/
 dist/
 *.egg-info/
+
+Exercise-09/plant_data/
