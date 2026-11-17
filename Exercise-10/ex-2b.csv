@@ -1,0 +1,5 @@
+,man : king :: woman : ?,paris : france :: london : ?,good : better :: bad : ?,walk : walking :: jump : ?,france : french :: germany : ?,tokyo : japan :: beijing : ?,do : did :: go : ?,father : mother :: uncle : ?
+"LSA (k=100, passages of 200 words)","burgundy, daughter, heir","macmillan, kent, elizabeth","despite, worse, slow","styles, piece, pieces","german, karl, prussian","china, chinese, taiwan","had, gave, was","wife, brother, daughter"
+"word2vec (window=5, skip-gram)","castile, daughter, throne","norway, holland, thailand","jobs, pentium, sophisticated","curve, detector, sliding","german, polish, hungarian","china, turkey, iran","went, going, threw","widow, niece, maternal"
+GloVe (x_max=10),"brother, daughter, son","kingdom, england, wales","harder, expensive, suited","splitting, vowel, egg","german, polish, dutch","china, america, india","went, back, ahead","cousin, wife, grandfather"
+PPMI+SVD (k=100),"daughter, castile, princess","england, kingdom, scotland","innovative, keyboard, poor","rotating, moves, whenever","german, austrian, swiss","china, taiwan, philippines","wanted, decided, came","cousin, niece, daughter"
